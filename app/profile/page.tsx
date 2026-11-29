@@ -66,7 +66,7 @@ export default function ProfilePage() {
             type="email"
             value={user?.email || ''}
             disabled
-            className="input-field bg-[#f5f5f7] text-dark-400 cursor-not-allowed"
+            className="input-field bg-dark-50 text-dark-400 cursor-not-allowed"
           />
           <p className="text-xs text-dark-400/70 mt-1">Email cannot be changed</p>
         </div>

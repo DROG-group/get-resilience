@@ -17,7 +17,7 @@ export default function HowItWorksPage() {
 
       {/* Context: Why This Process */}
       <ScrollReveal>
-        <div className="bg-[#f5f5f7] rounded-2xl p-8 mb-20">
+        <div className="bg-dark-50 rounded-2xl p-8 mb-20">
           <h2 className="text-lg font-bold text-dark mb-3">Why Coordination Is the Key</h2>
           <p className="text-sm text-dark-400 leading-relaxed">
             Platforms process millions of individual reports daily and most get dismissed.
@@ -31,7 +31,7 @@ export default function HowItWorksPage() {
       <ScrollReveal>
         <div className="mb-20">
           <div className="flex items-center gap-5 mb-4">
-            <div className="w-16 h-16 bg-brand-400 rounded-2xl flex items-center justify-center flex-shrink-0">
+            <div className="w-16 h-16 bg-brand-400 rounded-2xl flex items-center justify-center shrink-0">
               <IconUsers className="w-8 h-8 text-white" />
             </div>
             <div>
@@ -47,7 +47,7 @@ export default function HowItWorksPage() {
             </p>
 
             <div className="grid md:grid-cols-2 gap-5 mb-5">
-              <div className="bg-white rounded-xl border border-black/[0.08] p-6 transition-transform duration-200 hover:-translate-y-1">
+              <div className="bg-white rounded-xl border border-black/8 p-6 transition-transform duration-200 hover:-translate-y-1">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center">
                     <span className="text-lg font-bold text-brand-400">+</span>
@@ -64,14 +64,14 @@ export default function HowItWorksPage() {
                     { icon: IconCheck, text: 'Become admin and invite members' },
                   ].map(({ icon: Icon, text }) => (
                     <div key={text} className="flex items-center gap-3">
-                      <Icon className="w-4 h-4 text-brand-400 flex-shrink-0" />
+                      <Icon className="w-4 h-4 text-brand-400 shrink-0" />
                       <span className="text-sm text-dark-400">{text}</span>
                     </div>
                   ))}
                 </div>
               </div>
 
-              <div className="bg-white rounded-xl border border-black/[0.08] p-6 transition-transform duration-200 hover:-translate-y-1">
+              <div className="bg-white rounded-xl border border-black/8 p-6 transition-transform duration-200 hover:-translate-y-1">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center">
                     <IconUsers className="w-5 h-5 text-brand-400" />
@@ -88,7 +88,7 @@ export default function HowItWorksPage() {
                     { icon: IconCheck, text: 'One click to join and start contributing' },
                   ].map(({ icon: Icon, text }) => (
                     <div key={text} className="flex items-center gap-3">
-                      <Icon className="w-4 h-4 text-brand-400 flex-shrink-0" />
+                      <Icon className="w-4 h-4 text-brand-400 shrink-0" />
                       <span className="text-sm text-dark-400">{text}</span>
                     </div>
                   ))}
@@ -97,7 +97,7 @@ export default function HowItWorksPage() {
             </div>
 
             {/* CTA to browse councils */}
-            <div className="bg-[#f5f5f7] rounded-xl p-5 text-center">
+            <div className="bg-dark-50 rounded-xl p-5 text-center">
               <p className="text-sm text-dark-400 mb-3">
                 Councils are organized by country and focus area. Browse existing ones or create your own.
               </p>
@@ -121,7 +121,7 @@ export default function HowItWorksPage() {
       <ScrollReveal>
         <div className="mb-20">
           <div className="flex items-center gap-5 mb-4">
-            <div className="w-16 h-16 bg-dark rounded-2xl flex items-center justify-center flex-shrink-0">
+            <div className="w-16 h-16 bg-dark rounded-2xl flex items-center justify-center shrink-0">
               <IconCamera className="w-8 h-8 text-white" />
             </div>
             <div>
@@ -137,7 +137,7 @@ export default function HowItWorksPage() {
             </p>
 
             {/* Visual reporting pipeline */}
-            <div className="bg-[#f5f5f7] rounded-xl p-6 mb-5">
+            <div className="bg-dark-50 rounded-xl p-6 mb-5">
               <div className="grid sm:grid-cols-5 gap-4">
                 {[
                   { icon: IconTag, label: 'Platform', detail: 'Which platform hosts the content' },
@@ -148,7 +148,7 @@ export default function HowItWorksPage() {
                 ].map(({ icon: Icon, label, detail }, i) => (
                   <ScrollReveal key={label} delay={i * 80}>
                     <div className="relative">
-                      <div className="bg-white rounded-xl p-4 text-center border border-black/[0.06] h-full">
+                      <div className="bg-white rounded-xl p-4 text-center border border-black/6 h-full">
                         <div className="inline-flex items-center justify-center w-10 h-10 bg-brand-50 rounded-xl mb-2">
                           <Icon className="w-5 h-5 text-brand-400" />
                         </div>
@@ -173,7 +173,7 @@ export default function HowItWorksPage() {
 
             {/* Why DSA mapping matters */}
             <ScrollReveal>
-              <div className="bg-white rounded-xl border border-black/[0.08] p-5 mb-5">
+              <div className="bg-white rounded-xl border border-black/8 p-5 mb-5">
                 <h3 className="font-semibold text-dark text-sm mb-2">Why DSA Article Mapping Matters</h3>
                 <p className="text-xs text-dark-400 mb-4">
                   By automatically mapping your report to the correct articles, GetResilience ensures your complaint
@@ -189,7 +189,7 @@ export default function HowItWorksPage() {
                     'Art. 34 - Systemic risk assessment',
                     'Art. 51 - Cross-border coordination',
                   ].map((art) => (
-                    <span key={art} className="inline-flex items-center gap-1.5 bg-[#f5f5f7] rounded-full px-3 py-1.5 text-xs font-medium text-dark">
+                    <span key={art} className="inline-flex items-center gap-1.5 bg-dark-50 rounded-full px-3 py-1.5 text-xs font-medium text-dark">
                       <IconScale className="w-3 h-3 text-brand-400" />
                       {art}
                     </span>
@@ -200,9 +200,9 @@ export default function HowItWorksPage() {
 
             {/* Evidence permanence */}
             <ScrollReveal>
-              <div className="bg-[#f5f5f7] rounded-xl p-5">
+              <div className="bg-dark-50 rounded-xl p-5">
                 <div className="flex items-start gap-3">
-                  <IconShield className="w-5 h-5 text-brand-400 mt-0.5 flex-shrink-0" />
+                  <IconShield className="w-5 h-5 text-brand-400 mt-0.5 shrink-0" />
                   <div>
                     <h3 className="font-semibold text-dark text-sm mb-1">Permanent Evidence Archive</h3>
                     <p className="text-xs text-dark-400 leading-relaxed">
@@ -229,7 +229,7 @@ export default function HowItWorksPage() {
       <ScrollReveal>
         <div className="mb-20">
           <div className="flex items-center gap-5 mb-4">
-            <div className="w-16 h-16 bg-brand-400 rounded-2xl flex items-center justify-center flex-shrink-0">
+            <div className="w-16 h-16 bg-brand-400 rounded-2xl flex items-center justify-center shrink-0">
               <IconSend className="w-8 h-8 text-white" />
             </div>
             <div>
@@ -247,14 +247,14 @@ export default function HowItWorksPage() {
             {/* Visual: filing to 27 states */}
             <div className="bg-dark rounded-2xl p-8 text-white mb-5">
               <div className="flex flex-col md:flex-row items-center gap-8">
-                <div className="text-center flex-shrink-0">
+                <div className="text-center shrink-0">
                   <div className="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-2">
                     <IconUsers className="w-8 h-8 text-brand-300" />
                   </div>
                   <p className="text-sm font-medium text-white/80">Your Council</p>
                 </div>
 
-                <div className="hidden md:flex items-center flex-shrink-0">
+                <div className="hidden md:flex items-center shrink-0">
                   <div className="w-16 h-0.5 bg-brand-400/50" />
                   <svg className="w-3 h-3 text-brand-400 -ml-0.5" viewBox="0 0 12 12" fill="currentColor"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" strokeWidth="1.5" fill="none" /></svg>
                 </div>
@@ -267,7 +267,7 @@ export default function HowItWorksPage() {
                     {Array.from({ length: 27 }).map((_, i) => (
                       <div
                         key={i}
-                        className="aspect-square rounded bg-brand-400/70 flex items-center justify-center"
+                        className="aspect-square rounded-sm bg-brand-400/70 flex items-center justify-center"
                         style={{
                           animation: `stagger-in 400ms ease-out ${i * 40}ms both`,
                         }}
@@ -293,7 +293,7 @@ export default function HowItWorksPage() {
               ].map(({ icon: Icon, title, desc }, i) => (
                 <ScrollReveal key={title} delay={i * 100}>
                   <TiltCard glare>
-                    <div className="bg-white rounded-xl border border-black/[0.08] p-5">
+                    <div className="bg-white rounded-xl border border-black/8 p-5">
                       <div className="inline-flex items-center justify-center w-10 h-10 bg-brand-50 rounded-xl mb-3">
                         <Icon className="w-5 h-5 text-brand-400" />
                       </div>
@@ -307,9 +307,9 @@ export default function HowItWorksPage() {
 
             {/* Trusted Flagger path */}
             <ScrollReveal>
-              <div className="bg-[#f5f5f7] rounded-xl p-5">
+              <div className="bg-dark-50 rounded-xl p-5">
                 <div className="flex items-start gap-3">
-                  <IconCheck className="w-5 h-5 text-brand-400 mt-0.5 flex-shrink-0" />
+                  <IconCheck className="w-5 h-5 text-brand-400 mt-0.5 shrink-0" />
                   <div>
                     <h3 className="font-semibold text-dark text-sm mb-1">The Path to Trusted Flagger Status</h3>
                     <p className="text-xs text-dark-400 leading-relaxed">
@@ -369,13 +369,13 @@ export default function HowItWorksPage() {
             ].map((step, i) => (
               <div key={step.status} className="flex gap-4">
                 <div className="flex flex-col items-center">
-                  <div className={`w-4 h-4 rounded-full ${step.color} flex-shrink-0 mt-1.5`} />
-                  {i < 4 && <div className="w-0.5 h-full bg-black/[0.08] min-h-[60px]" />}
+                  <div className={`w-4 h-4 rounded-full ${step.color} shrink-0 mt-1.5`} />
+                  {i < 4 && <div className="w-0.5 h-full bg-black/8 min-h-[60px]" />}
                 </div>
                 <div className="pb-6">
                   <div className="flex items-center gap-3 mb-1">
                     <h4 className="font-semibold text-dark text-sm">{step.status}</h4>
-                    <span className="text-xs text-dark-400 bg-[#f5f5f7] rounded-full px-2.5 py-0.5">{step.time}</span>
+                    <span className="text-xs text-dark-400 bg-dark-50 rounded-full px-2.5 py-0.5">{step.time}</span>
                   </div>
                   <p className="text-xs text-dark-400 leading-relaxed">{step.desc}</p>
                 </div>
@@ -387,7 +387,7 @@ export default function HowItWorksPage() {
 
       {/* Learn More */}
       <ScrollReveal>
-        <div className="bg-white rounded-2xl border border-black/[0.08] p-8 mb-20">
+        <div className="bg-white rounded-2xl border border-black/8 p-8 mb-20">
           <h2 className="text-xl font-bold text-dark mb-3">Want to Learn More About Disinformation?</h2>
           <p className="text-dark-400 text-sm mb-4">
             SAUFEX&apos;s sister platform <strong>EMOD</strong> offers 75+ free e-learning modules on disinformation

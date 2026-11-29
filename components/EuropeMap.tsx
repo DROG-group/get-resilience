@@ -280,11 +280,11 @@ export default function EuropeMap({ councils = [] }: EuropeMapProps) {
       {/* Legend */}
       <div className="flex items-center justify-center gap-6 mt-4">
         <div className="flex items-center gap-2">
-          <div className="w-4 h-3 rounded bg-brand-400" />
+          <div className="w-4 h-3 rounded-sm bg-brand-400" />
           <span className="text-xs text-dark-400">Active Council ({activeCount})</span>
         </div>
         <div className="flex items-center gap-2">
-          <div className="w-4 h-3 rounded bg-[#e4e4e7]" />
+          <div className="w-4 h-3 rounded-sm bg-dark-100" />
           <span className="text-xs text-dark-400">Coming Soon</span>
         </div>
       </div>

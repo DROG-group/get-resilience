@@ -31,7 +31,7 @@ export default function FileUpload({ onFilesSelected, maxFiles = 5, accept = 'im
     <div>
       <div
         className={`border-2 border-dashed rounded-lg p-6 text-center cursor-pointer transition-colors ${
-          dragActive ? 'border-brand-400 bg-brand-50' : 'border-black/[0.08] hover:border-brand-300'
+          dragActive ? 'border-brand-400 bg-brand-50' : 'border-black/8 hover:border-brand-300'
         }`}
         onClick={() => inputRef.current?.click()}
         onDragOver={(e) => { e.preventDefault(); setDragActive(true) }}
@@ -64,7 +64,7 @@ export default function FileUpload({ onFilesSelected, maxFiles = 5, accept = 'im
       {files.length > 0 && (
         <ul className="mt-3 space-y-2">
           {files.map((file, i) => (
-            <li key={i} className="flex items-center justify-between bg-[#f5f5f7] rounded-lg px-3 py-2 text-sm">
+            <li key={i} className="flex items-center justify-between bg-dark-50 rounded-lg px-3 py-2 text-sm">
               <span className="truncate text-dark">{file.name}</span>
               <button
                 type="button"

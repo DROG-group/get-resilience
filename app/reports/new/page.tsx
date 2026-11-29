@@ -42,7 +42,7 @@ function TrainingGate({ children }: { children: React.ReactNode }) {
 
         <div className="p-4 bg-amber-50 border border-amber-200 rounded-lg mb-6">
           <div className="flex items-center gap-4">
-            <div className="w-10 h-10 bg-amber-200 rounded-full flex items-center justify-center flex-shrink-0">
+            <div className="w-10 h-10 bg-amber-200 rounded-full flex items-center justify-center shrink-0">
               <svg className="w-5 h-5 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
@@ -227,7 +227,7 @@ function NewReportForm() {
                 className={`flex items-start gap-3 p-3 rounded-lg border cursor-pointer transition-colors ${
                   violationType === type.id
                     ? 'border-brand-400 bg-brand-50'
-                    : 'border-black/[0.08] hover:border-brand-300'
+                    : 'border-black/8 hover:border-brand-300'
                 }`}
               >
                 <input

@@ -27,7 +27,7 @@ export default function ReportsPage() {
         <button
           onClick={() => setStatusFilter('')}
           className={`px-3 py-1.5 rounded-full text-sm font-medium transition-colors ${
-            !statusFilter ? 'bg-dark text-white' : 'bg-[#f5f5f7] text-dark-400 hover:text-dark'
+            !statusFilter ? 'bg-dark text-white' : 'bg-dark-50 text-dark-400 hover:text-dark'
           }`}
         >
           All
@@ -39,7 +39,7 @@ export default function ReportsPage() {
             className={`px-3 py-1.5 rounded-full text-sm font-medium transition-colors ${
               statusFilter === status.id
                 ? 'bg-dark text-white'
-                : 'bg-[#f5f5f7] text-dark-400 hover:text-dark'
+                : 'bg-dark-50 text-dark-400 hover:text-dark'
             }`}
           >
             {status.name}

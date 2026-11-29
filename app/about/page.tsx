@@ -54,7 +54,7 @@ export default function AboutPage() {
               <FlipCard
                 height="200px"
                 front={
-                  <div className="bg-[#f5f5f7] rounded-2xl p-6 h-full">
+                  <div className="bg-dark-50 rounded-2xl p-6 h-full">
                     <div className={`w-12 h-12 rounded-xl ${card.iconBg} flex items-center justify-center mb-4`}>
                       {card.icon}
                     </div>
@@ -85,7 +85,7 @@ export default function AboutPage() {
 
         <div className="grid md:grid-cols-2 gap-6 mb-8">
           <ScrollReveal delay={0}>
-            <div className="bg-white rounded-xl border border-black/[0.08] p-6">
+            <div className="bg-white rounded-xl border border-black/8 p-6">
               <div className="flex items-center gap-3 mb-3">
                 <div className="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center">
                   <IconUsers className="w-5 h-5 text-brand-400" />
@@ -94,19 +94,19 @@ export default function AboutPage() {
               </div>
               <ul className="space-y-2 text-sm text-dark-400">
                 <li className="flex items-start gap-2">
-                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                   <span>Any EU citizen can create a council for their country and focus area</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                   <span>Members document platform violations with evidence and context</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                   <span>Reports are automatically mapped to relevant DSA articles</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                   <span>Coordinated submissions go to all 27 Digital Services Coordinators at once</span>
                 </li>
               </ul>
@@ -114,7 +114,7 @@ export default function AboutPage() {
           </ScrollReveal>
 
           <ScrollReveal delay={100}>
-            <div className="bg-white rounded-xl border border-black/[0.08] p-6">
+            <div className="bg-white rounded-xl border border-black/8 p-6">
               <div className="flex items-center gap-3 mb-3">
                 <div className="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center">
                   <IconScale className="w-5 h-5 text-brand-400" />
@@ -123,19 +123,19 @@ export default function AboutPage() {
               </div>
               <ul className="space-y-2 text-sm text-dark-400">
                 <li className="flex items-start gap-2">
-                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                   <span>They give citizens a direct voice in how platforms are governed</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                   <span>Coordinated reports establish systemic patterns regulators can&apos;t ignore</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                   <span>Members learn from each other and build trust through joint action</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                  <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                   <span>Councils can evolve toward DSA Trusted Flagger status for priority enforcement</span>
                 </li>
               </ul>
@@ -144,7 +144,7 @@ export default function AboutPage() {
         </div>
 
         <ScrollReveal>
-          <div className="bg-[#f5f5f7] rounded-2xl p-6 mb-6">
+          <div className="bg-dark-50 rounded-2xl p-6 mb-6">
             <h3 className="font-semibold text-dark text-sm mb-2">GetResilience and the Broader SAUFEX Model</h3>
             <p className="text-xs text-dark-400 leading-relaxed">
               The SAUFEX research project envisions Resilience Councils at multiple levels: local citizen groups,
@@ -213,7 +213,7 @@ export default function AboutPage() {
                     className={`rounded-2xl p-5 h-full ${
                       p.highlight
                         ? 'bg-brand-400 text-white'
-                        : 'bg-white border border-black/[0.08]'
+                        : 'bg-white border border-black/8'
                     }`}
                   >
                     <div className="flex items-center gap-3 mb-2">
@@ -254,9 +254,9 @@ export default function AboutPage() {
             Effective reporting requires understanding how disinformation works. EMOD provides the knowledge foundation.
           </p>
 
-          <div className="bg-white rounded-2xl border border-black/[0.08] p-8">
+          <div className="bg-white rounded-2xl border border-black/8 p-8">
             <div className="flex flex-col md:flex-row gap-8">
-              <div className="flex-shrink-0">
+              <div className="shrink-0">
                 <div className="w-16 h-16 bg-brand-50 rounded-2xl flex items-center justify-center">
                   <IconDocument className="w-8 h-8 text-brand-400" />
                 </div>
@@ -331,7 +331,7 @@ export default function AboutPage() {
               <FlipCard
                 height="160px"
                 front={
-                  <div className="bg-[#f5f5f7] rounded-2xl p-5 h-full flex flex-col justify-center">
+                  <div className="bg-dark-50 rounded-2xl p-5 h-full flex flex-col justify-center">
                     <div className="flex items-center gap-2 mb-2">
                       <IconScale className="w-4 h-4 text-brand-400" />
                       <span className="text-xs font-bold text-brand-400">{item.art}</span>
@@ -355,7 +355,7 @@ export default function AboutPage() {
 
       {/* EU Funding */}
       <ScrollReveal>
-        <div className="bg-[#f5f5f7] rounded-xl p-6 mb-12">
+        <div className="bg-dark-50 rounded-xl p-6 mb-12">
           <p className="text-xs text-dark-400 text-center leading-relaxed">
             This project has received funding from the European Union&apos;s Horizon Europe research
             and innovation programme under grant agreement No. 101132494. The content represents

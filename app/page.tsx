@@ -11,8 +11,8 @@ export default function HomePage() {
     <div>
       {/* Hero */}
       <section className="relative bg-[#fafafa] py-20 lg:py-28 overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_rgba(139,127,245,0.08),_transparent_50%)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,_rgba(212,160,0,0.04),_transparent_50%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(139,127,245,0.08),transparent_50%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,rgba(212,160,0,0.04),transparent_50%)]" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <ScrollReveal>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight text-dark">
@@ -67,7 +67,7 @@ export default function HomePage() {
                 <FlipCard
                   height="160px"
                   front={
-                    <div className="bg-[#f5f5f7] rounded-2xl p-6 h-full flex flex-col items-center justify-center text-center">
+                    <div className="bg-dark-50 rounded-2xl p-6 h-full flex flex-col items-center justify-center text-center">
                       <div className="text-3xl font-extrabold text-brand-400 mb-2">
                         <AnimatedCounter value={stat.value} prefix={stat.prefix} suffix={stat.suffix} />
                       </div>
@@ -87,7 +87,7 @@ export default function HomePage() {
       </section>
 
       {/* The DSA Opportunity */}
-      <section className="py-20 bg-[#f5f5f7]">
+      <section className="py-20 bg-dark-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <h2 className="text-3xl font-bold text-center text-dark mb-4">
@@ -102,7 +102,7 @@ export default function HomePage() {
           <div className="grid md:grid-cols-2 gap-6">
             <ScrollReveal delay={0}>
               <TiltCard glare>
-                <div className="bg-white rounded-xl border border-black/[0.08] p-6">
+                <div className="bg-white rounded-xl border border-black/8 p-6">
                   <div className="flex items-center gap-3 mb-3">
                     <div className="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center">
                       <IconDocument className="w-5 h-5 text-brand-400" />
@@ -111,19 +111,19 @@ export default function HomePage() {
                   </div>
                   <ul className="space-y-2 text-sm text-dark-400">
                     <li className="flex items-start gap-2">
-                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                       <span><strong>Art. 16:</strong> Report illegal content directly to platforms, and they must act</span>
                     </li>
                     <li className="flex items-start gap-2">
-                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                       <span><strong>Art. 17:</strong> Platforms must explain every moderation decision to you</span>
                     </li>
                     <li className="flex items-start gap-2">
-                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                       <span><strong>Art. 20:</strong> Appeal any decision through internal complaint systems</span>
                     </li>
                     <li className="flex items-start gap-2">
-                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                       <span><strong>Art. 22:</strong> Trusted Flaggers (organisations with proven expertise) get priority treatment from platforms</span>
                     </li>
                   </ul>
@@ -133,7 +133,7 @@ export default function HomePage() {
 
             <ScrollReveal delay={100}>
               <TiltCard glare>
-                <div className="bg-white rounded-xl border border-black/[0.08] p-6">
+                <div className="bg-white rounded-xl border border-black/8 p-6">
                   <div className="flex items-center gap-3 mb-3">
                     <div className="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center">
                       <IconScale className="w-5 h-5 text-brand-400" />
@@ -142,19 +142,19 @@ export default function HomePage() {
                   </div>
                   <ul className="space-y-2 text-sm text-dark-400">
                     <li className="flex items-start gap-2">
-                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                       <span><strong>Art. 34:</strong> Cross-border patterns trigger mandatory risk assessments by platforms with 45M+ EU users</span>
                     </li>
                     <li className="flex items-start gap-2">
-                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                       <span><strong>Art. 51 &amp; 56:</strong> Regulators must coordinate across borders when multiple states are affected</span>
                     </li>
                     <li className="flex items-start gap-2">
-                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                       <span>Coordinated reports establish <strong>systemic patterns</strong> that single reports cannot</span>
                     </li>
                     <li className="flex items-start gap-2">
-                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0" />
+                      <IconCheck className="w-4 h-4 text-brand-400 mt-0.5 shrink-0" />
                       <span>Councils can work toward <strong>Trusted Flagger</strong> status for priority enforcement</span>
                     </li>
                   </ul>
@@ -180,7 +180,7 @@ export default function HomePage() {
           {/* Step 1 */}
           <ScrollReveal>
             <div className="flex flex-col md:flex-row items-center gap-8 mb-6">
-              <div className="flex-shrink-0 w-20 h-20 bg-brand-400 rounded-2xl flex items-center justify-center">
+              <div className="shrink-0 w-20 h-20 bg-brand-400 rounded-2xl flex items-center justify-center">
                 <IconUsers className="w-10 h-10 text-white" />
               </div>
               <div className="flex-1 text-center md:text-left">
@@ -191,9 +191,9 @@ export default function HomePage() {
                   climate, or foreign interference. Any EU citizen can start one.
                 </p>
               </div>
-              <div className="hidden md:grid grid-cols-3 gap-3 flex-shrink-0">
+              <div className="hidden md:grid grid-cols-3 gap-3 shrink-0">
                 {['Netherlands', 'Poland', 'Finland'].map((c) => (
-                  <div key={c} className="bg-white rounded-lg px-3 py-2 text-xs font-medium text-dark border border-black/[0.06] text-center">
+                  <div key={c} className="bg-white rounded-lg px-3 py-2 text-xs font-medium text-dark border border-black/6 text-center">
                     {c}
                   </div>
                 ))}
@@ -209,7 +209,7 @@ export default function HomePage() {
           {/* Step 2 */}
           <ScrollReveal>
             <div className="flex flex-col md:flex-row items-center gap-8 mb-6">
-              <div className="flex-shrink-0 w-20 h-20 bg-dark rounded-2xl flex items-center justify-center">
+              <div className="shrink-0 w-20 h-20 bg-dark rounded-2xl flex items-center justify-center">
                 <IconCamera className="w-10 h-10 text-white" />
               </div>
               <div className="flex-1 text-center md:text-left">
@@ -219,12 +219,12 @@ export default function HomePage() {
                   Screenshot it, paste the URL, categorize the violation. The system automatically maps your report to relevant DSA articles.
                 </p>
               </div>
-              <div className="hidden md:flex gap-2 flex-shrink-0">
+              <div className="hidden md:flex gap-2 shrink-0">
                 {[
                   { icon: IconCamera, label: 'Screenshot' },
                   { icon: IconDocument, label: 'DSA Map' },
                 ].map(({ icon: Icon, label }) => (
-                  <div key={label} className="bg-white rounded-lg px-3 py-2 flex items-center gap-2 border border-black/[0.06]">
+                  <div key={label} className="bg-white rounded-lg px-3 py-2 flex items-center gap-2 border border-black/6">
                     <Icon className="w-4 h-4 text-brand-400" />
                     <span className="text-xs font-medium text-dark">{label}</span>
                   </div>
@@ -241,7 +241,7 @@ export default function HomePage() {
           {/* Step 3 */}
           <ScrollReveal>
             <div className="flex flex-col md:flex-row items-center gap-8">
-              <div className="flex-shrink-0 w-20 h-20 bg-brand-400 rounded-2xl flex items-center justify-center">
+              <div className="shrink-0 w-20 h-20 bg-brand-400 rounded-2xl flex items-center justify-center">
                 <IconSend className="w-10 h-10 text-white" />
               </div>
               <div className="flex-1 text-center md:text-left">
@@ -252,11 +252,11 @@ export default function HomePage() {
                   Under Art. 51 &amp; 56, they <em>must</em> coordinate their response.
                 </p>
               </div>
-              <div className="hidden md:block flex-shrink-0">
-                <div className="bg-white rounded-xl p-3 border border-black/[0.06]">
+              <div className="hidden md:block shrink-0">
+                <div className="bg-white rounded-xl p-3 border border-black/6">
                   <div className="grid grid-cols-9 gap-1">
                     {Array.from({ length: 27 }).map((_, i) => (
-                      <div key={i} className="w-3 h-3 rounded-sm bg-brand-400/80" />
+                      <div key={i} className="w-3 h-3 rounded-xs bg-brand-400/80" />
                     ))}
                   </div>
                   <p className="text-[10px] text-dark-400 text-center mt-1.5">27 member states</p>
@@ -268,7 +268,7 @@ export default function HomePage() {
       </section>
 
       {/* Why Coordination - Visual Comparison */}
-      <section className="py-20 bg-[#f5f5f7]">
+      <section className="py-20 bg-dark-50">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <h2 className="text-3xl font-bold text-center text-dark mb-4">
@@ -282,7 +282,7 @@ export default function HomePage() {
           <div className="grid md:grid-cols-2 gap-6">
             {/* Without Council */}
             <ScrollReveal delay={0}>
-              <div className="bg-white rounded-2xl border border-black/[0.08] p-8">
+              <div className="bg-white rounded-2xl border border-black/8 p-8">
                 <div className="flex items-center gap-3 mb-6">
                   <div className="w-10 h-10 rounded-full bg-red-100 flex items-center justify-center">
                     <IconX className="w-5 h-5 text-red-500" />
@@ -291,13 +291,13 @@ export default function HomePage() {
                 </div>
                 <div className="space-y-4">
                   <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-full bg-[#f5f5f7] flex items-center justify-center flex-shrink-0">
+                    <div className="w-8 h-8 rounded-full bg-dark-50 flex items-center justify-center shrink-0">
                       <IconPerson className="w-4 h-4 text-dark-400" />
                     </div>
-                    <div className="flex-1 h-1 bg-[#f5f5f7] rounded" />
-                    <div className="text-xs text-dark-400 bg-[#f5f5f7] rounded-full px-3 py-1">1 report</div>
-                    <div className="flex-1 h-1 bg-[#f5f5f7] rounded" />
-                    <div className="w-8 h-8 rounded-full bg-[#f5f5f7] flex items-center justify-center flex-shrink-0">
+                    <div className="flex-1 h-1 bg-dark-50 rounded-sm" />
+                    <div className="text-xs text-dark-400 bg-dark-50 rounded-full px-3 py-1">1 report</div>
+                    <div className="flex-1 h-1 bg-dark-50 rounded-sm" />
+                    <div className="w-8 h-8 rounded-full bg-dark-50 flex items-center justify-center shrink-0">
                       <IconFlag className="w-4 h-4 text-dark-400" />
                     </div>
                   </div>
@@ -324,19 +324,19 @@ export default function HomePage() {
                 </div>
                 <div className="space-y-4">
                   <div className="flex items-center gap-3">
-                    <div className="flex -space-x-2 flex-shrink-0">
+                    <div className="flex -space-x-2 shrink-0">
                       {[1, 2, 3].map((i) => (
                         <div key={i} className="w-8 h-8 rounded-full bg-brand-100 border-2 border-white flex items-center justify-center">
                           <IconPerson className="w-4 h-4 text-brand-400" />
                         </div>
                       ))}
                     </div>
-                    <div className="flex-1 h-1 bg-brand-100 rounded" />
+                    <div className="flex-1 h-1 bg-brand-100 rounded-sm" />
                     <div className="text-xs text-brand-600 bg-brand-50 rounded-full px-3 py-1 font-medium">27 filings</div>
-                    <div className="flex-1 h-1 bg-brand-100 rounded" />
-                    <div className="flex -space-x-1.5 flex-shrink-0">
+                    <div className="flex-1 h-1 bg-brand-100 rounded-sm" />
+                    <div className="flex -space-x-1.5 shrink-0">
                       {[1, 2, 3].map((i) => (
-                        <div key={i} className="w-6 h-6 rounded-sm bg-brand-400/80 border border-white" />
+                        <div key={i} className="w-6 h-6 rounded-xs bg-brand-400/80 border border-white" />
                       ))}
                     </div>
                   </div>
@@ -375,7 +375,7 @@ export default function HomePage() {
       </section>
 
       {/* SAUFEX + EMOD */}
-      <section className="py-20 bg-[#f5f5f7]">
+      <section className="py-20 bg-dark-50">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <h2 className="text-3xl font-bold text-center text-dark mb-4">
@@ -393,7 +393,7 @@ export default function HomePage() {
           <div className="grid md:grid-cols-2 gap-6 mb-8">
             <ScrollReveal delay={0}>
               <TiltCard glare>
-                <div className="bg-white rounded-xl border border-black/[0.08] p-6">
+                <div className="bg-white rounded-xl border border-black/8 p-6">
                   <div className="flex items-center gap-3 mb-3">
                     <div className="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center">
                       <IconShield className="w-5 h-5 text-brand-400" />
@@ -411,7 +411,7 @@ export default function HomePage() {
 
             <ScrollReveal delay={100}>
               <TiltCard glare>
-                <div className="bg-white rounded-xl border border-black/[0.08] p-6">
+                <div className="bg-white rounded-xl border border-black/8 p-6">
                   <div className="flex items-center gap-3 mb-3">
                     <div className="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center">
                       <IconDocument className="w-5 h-5 text-brand-400" />

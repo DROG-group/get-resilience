@@ -149,7 +149,7 @@ export default function FAQPage() {
             <a
               key={section.category}
               href={`#${section.category.toLowerCase().replace(/\s+/g, '-')}`}
-              className="text-sm font-medium px-4 py-2 rounded-full bg-[#f5f5f7] text-dark-400 hover:text-dark hover:bg-brand-50 transition-colors"
+              className="text-sm font-medium px-4 py-2 rounded-full bg-dark-50 text-dark-400 hover:text-dark hover:bg-brand-50 transition-colors"
             >
               {section.category}
             </a>
@@ -167,12 +167,12 @@ export default function FAQPage() {
                 {section.questions.map((faq) => (
                   <details
                     key={faq.q}
-                    className="group bg-white rounded-xl border border-black/[0.08] overflow-hidden"
+                    className="group bg-white rounded-xl border border-black/8 overflow-hidden"
                   >
-                    <summary className="flex items-center justify-between gap-4 px-6 py-4 cursor-pointer hover:bg-[#f5f5f7] transition-colors list-none [&::-webkit-details-marker]:hidden">
+                    <summary className="flex items-center justify-between gap-4 px-6 py-4 cursor-pointer hover:bg-dark-50 transition-colors list-none [&::-webkit-details-marker]:hidden">
                       <h3 className="font-semibold text-dark text-sm sm:text-base">{faq.q}</h3>
                       <svg
-                        className="w-5 h-5 text-dark-400 flex-shrink-0 transition-transform group-open:rotate-180"
+                        className="w-5 h-5 text-dark-400 shrink-0 transition-transform group-open:rotate-180"
                         fill="none"
                         stroke="currentColor"
                         viewBox="0 0 24 24"
@@ -193,7 +193,7 @@ export default function FAQPage() {
 
       {/* Still have questions */}
       <ScrollReveal>
-        <div className="mt-16 bg-[#f5f5f7] rounded-2xl p-8 text-center">
+        <div className="mt-16 bg-dark-50 rounded-2xl p-8 text-center">
           <h2 className="text-xl font-bold text-dark mb-2">Still have questions?</h2>
           <p className="text-dark-400 mb-6">
             Learn more about the full process or get started right away.
@@ -201,7 +201,7 @@ export default function FAQPage() {
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link
               href="/how-it-works"
-              className="bg-white text-dark font-semibold px-6 py-2.5 rounded-full border border-black/[0.08] hover:border-brand-400 transition-colors"
+              className="bg-white text-dark font-semibold px-6 py-2.5 rounded-full border border-black/8 hover:border-brand-400 transition-colors"
             >
               How It Works
             </Link>

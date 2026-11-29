@@ -14,22 +14,22 @@ export default function FlipCard({ front, back, className = '', height = '160px'
 
   return (
     <div
-      className={`group [perspective:1000px] ${className}`}
+      className={`group perspective-[1000px] ${className}`}
       style={{ height }}
       onClick={() => setFlipped((f) => !f)}
     >
       <div
-        className={`relative w-full h-full transition-transform duration-600 [transform-style:preserve-3d] cursor-pointer
-          ${flipped ? '[transform:rotateY(180deg)]' : ''}
-          md:group-hover:[transform:rotateY(180deg)]`}
+        className={`relative w-full h-full transition-transform duration-600 transform-3d cursor-pointer
+          ${flipped ? 'transform-[rotateY(180deg)]' : ''}
+          md:group-hover:transform-[rotateY(180deg)]`}
         style={{ transitionDuration: '600ms' }}
       >
         {/* Front */}
-        <div className="absolute inset-0 [backface-visibility:hidden] rounded-2xl overflow-hidden">
+        <div className="absolute inset-0 backface-hidden rounded-2xl overflow-hidden">
           {front}
         </div>
         {/* Back */}
-        <div className="absolute inset-0 [backface-visibility:hidden] [transform:rotateY(180deg)] rounded-2xl overflow-hidden">
+        <div className="absolute inset-0 backface-hidden transform-[rotateY(180deg)] rounded-2xl overflow-hidden">
           {back}
         </div>
       </div>
