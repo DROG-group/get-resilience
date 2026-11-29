@@ -108,7 +108,7 @@ export default function CreateCouncilPage() {
             id="isPublic"
             checked={isPublic}
             onChange={(e) => setIsPublic(e.target.checked)}
-            className="w-4 h-4 text-brand-400 rounded border-black/[0.08] bg-white"
+            className="w-4 h-4 text-brand-400 rounded-sm border-black/8 bg-white"
           />
           <label htmlFor="isPublic" className="text-sm text-dark-400">
             Public council (anyone can find and join)

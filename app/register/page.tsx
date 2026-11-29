@@ -54,15 +54,15 @@ export default function RegisterPage() {
               <h3 className="font-semibold text-dark text-sm mb-2">What happens next?</h3>
               <ol className="space-y-2 text-sm text-dark-400">
                 <li className="flex items-start gap-2">
-                  <span className="bg-brand-400 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs flex-shrink-0 mt-0.5">1</span>
+                  <span className="bg-brand-400 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs shrink-0 mt-0.5">1</span>
                   <span>Confirm your email and sign in</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="bg-brand-400 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs flex-shrink-0 mt-0.5">2</span>
+                  <span className="bg-brand-400 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs shrink-0 mt-0.5">2</span>
                   <span><strong>Complete the free DSA training</strong> on EMOD (~30 min) to learn how to file effective reports</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="bg-brand-400 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs flex-shrink-0 mt-0.5">3</span>
+                  <span className="bg-brand-400 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs shrink-0 mt-0.5">3</span>
                   <span>Join a council and start submitting violation reports</span>
                 </li>
               </ol>
